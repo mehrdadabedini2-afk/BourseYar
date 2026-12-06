@@ -1,1 +1,16 @@
 
+
+name: Build BourseYar
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test workflow
+        run: echo "BourseYar workflow is working"
